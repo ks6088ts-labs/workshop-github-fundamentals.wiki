@@ -1,4 +1,4 @@
-# ハンズオン
+# ワークショップ
 
 ## 環境の準備
 
@@ -48,3 +48,5 @@ dotnet new console
 dotnet run
 # > Hello, World!
 ```
+
+[dotnet テストと xUnit を使用した .NET での単体テスト C#](https://learn.microsoft.com/ja-jp/dotnet/core/testing/unit-testing-with-dotnet-test) を参考に簡単なサンプルコードを追加する
