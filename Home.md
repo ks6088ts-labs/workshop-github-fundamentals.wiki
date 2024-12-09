@@ -20,3 +20,31 @@ winget install Microsoft.DotNet.AspNetCore.9
 ```ps
 gh repo create ks6088ts-labs/workshop-github-fundamentals --public
 ```
+
+### Visual Studio Code 環境の構築
+
+- [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) をインストール
+
+## 開発
+
+リポジトリを Clone する。
+
+```ps
+git clone https://github.com/ks6088ts-labs/workshop-github-fundamentals.git
+
+cd workshop-github-fundamentals
+```
+
+テンプレートとなるコードを生成する。
+
+```ps
+# create gitignore file
+dotnet new gitignore
+
+# create console app
+dotnet new console
+
+# run console app
+dotnet run
+# > Hello, World!
+```
