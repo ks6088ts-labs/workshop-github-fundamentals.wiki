@@ -27,6 +27,8 @@ gh repo create ks6088ts-labs/workshop-github-fundamentals --public
 
 ## 開発
 
+### サンプルコードの追加
+
 リポジトリを Clone する。
 
 ```ps
@@ -35,18 +37,27 @@ git clone https://github.com/ks6088ts-labs/workshop-github-fundamentals.git
 cd workshop-github-fundamentals
 ```
 
-テンプレートとなるコードを生成する。
+不要なファイルをコミットしないように、gitignore を生成する。
 
 ```ps
-# create gitignore file
 dotnet new gitignore
-
-# create console app
-dotnet new console
-
-# run console app
-dotnet run
-# > Hello, World!
 ```
 
-[dotnet テストと xUnit を使用した .NET での単体テスト C#](https://learn.microsoft.com/ja-jp/dotnet/core/testing/unit-testing-with-dotnet-test) を参考に簡単なサンプルコードを追加する
+[チュートリアル: マネージド コードの単体テストを作成し、実行する](https://learn.microsoft.com/ja-jp/visualstudio/test/walkthrough-creating-and-running-unit-tests-for-managed-code?view=vs-2022) を参考に簡単なサンプルコードを追加する。
+
+[バグを修正する](https://learn.microsoft.com/ja-jp/visualstudio/test/walkthrough-creating-and-running-unit-tests-for-managed-code?view=vs-2022#correct-the-bug) 手前の状態でコミットする。
+
+### GitHub Actions の作成
+
+[GitHub Actions のクイックスタート](https://docs.github.com/ja/actions/writing-workflows/quickstart) を参考にワークフローを `.github/workflows/test.yml` として作成する。
+
+GitHub Actions の実行結果が期待通り失敗していることを確認する。
+GitHub Actions 追加時点でのバージョンを `v0.0.1` として tag を打つ。
+
+### Issue の作成
+
+`v0.0.1` 時点では単体テストに失敗しているため不具合がある。
+
+[Issue の作成](https://docs.github.com/ja/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) を参考に不具合チケットを切る。
+
+[リポジトリ用に Issue テンプレートを設定する](https://docs.github.com/ja/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository) ことで不具合報告のテンプレートを作成できる。
