@@ -37,7 +37,7 @@ git clone https://github.com/ks6088ts-labs/workshop-github-fundamentals.git
 cd workshop-github-fundamentals
 ```
 
-不要なファイルをコミットしないように、gitignore を生成する。
+不要なファイルをコミットしないように、gitignore を生成する。 [43c36c7](https://github.com/ks6088ts-labs/workshop-github-fundamentals/commit/43c36c77e1ed3be79f9b6a488f8e3212b4e0b542)
 
 ```ps
 dotnet new gitignore
@@ -52,13 +52,13 @@ dotnet new gitignore
 [GitHub Actions のクイックスタート](https://docs.github.com/ja/actions/writing-workflows/quickstart) を参考にワークフローを `.github/workflows/test.yml` として作成する。
 
 GitHub Actions の実行結果が期待通り失敗していることを確認する。
-GitHub Actions 追加時点でのバージョンを `v0.0.1` として tag を打つ。
+GitHub Actions 追加時点でのバージョンを [v0.0.1](https://github.com/ks6088ts-labs/workshop-github-fundamentals/tree/v0.0.1) として tag を打つ。
 
 ### Issue の作成
 
 `v0.0.1` 時点では単体テストに失敗しているため不具合がある。
 
-[Issue の作成](https://docs.github.com/ja/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) を参考に不具合チケットを切る。
+[Issue の作成](https://docs.github.com/ja/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) を参考に不具合チケット ([BankAccountTests の単体テストが失敗している #1](https://github.com/ks6088ts-labs/workshop-github-fundamentals/issues/1))を切る。
 
 [リポジトリ用に Issue テンプレートを設定する](https://docs.github.com/ja/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository) ことで不具合報告のテンプレートを作成できる。
 
@@ -84,9 +84,9 @@ git push origin bugfix/issue-1_fix-unit-test
 
 ### プルリクエストの作成
 
-[pull request の作成](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) を参考にプルリクエストを作成する。
+[pull request の作成](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) を参考にプルリクエスト([fix Debit method implementation #2](https://github.com/ks6088ts-labs/workshop-github-fundamentals/pull/2))を作成する。
 
-GitHub Actions のテストが成功していることを確認する。
+GitHub Actions のテストが成功していることを確認する。 [fix Debit method implementation #5](https://github.com/ks6088ts-labs/workshop-github-fundamentals/actions/runs/12231886688)
 
 レビュアーの承認を受けてからマージする。
 
@@ -106,3 +106,11 @@ gh-pages ブランチを作成し、リポジトリのルートに適当な HTML
 GitHub の組織名が `ks6088ts-labs`, リポジトリ名が `workshop-github-fundamentals` の場合、以下の URL で Web サイトが公開される。
 
 https://ks6088ts-labs.github.io/workshop-github-fundamentals/
+
+## カバレッジを計測する
+
+カバレッジ計測処理を追加する Issue ([add code coverage report #3](https://github.com/ks6088ts-labs/workshop-github-fundamentals/issues/3)) を作成する。
+
+カバレッジ計測処理を追加するプルリクエストを作成する。 ref.[add code coverage report #4](https://github.com/ks6088ts-labs/workshop-github-fundamentals/pull/4)
+
+カバレッジ計測結果が出力されることを確認する。 ref. [Code Coverage](https://github.com/ks6088ts-labs/workshop-github-fundamentals/pull/4#issuecomment-2527380533)
