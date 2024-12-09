@@ -91,3 +91,18 @@ GitHub Actions のテストが成功していることを確認する。
 レビュアーの承認を受けてからマージする。
 
 Issue を閉じる(プルリクエストに `Fixes #ISSUE_NUMBER` と記載しているとプルリクエストがマージされると自動でクローズされる)
+
+## GitHub Pages を利用する
+
+### 設定
+
+[GitHub Pages サイトの公開元を設定する](https://docs.github.com/ja/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) を参考に GitHub Pages の公開設定を行う。
+ここでは `gh-pages` ブランチのルートからデプロイできるように以下の設定を行う。
+
+![スクリーンショット 2024-12-09 175529](https://github.com/user-attachments/assets/ba726283-1d9c-4744-8492-9035c9f4393b)
+
+gh-pages ブランチを作成し、リポジトリのルートに適当な HTML ファイルを作成して追加する。
+
+GitHub の組織名が `ks6088ts-labs`, リポジトリ名が `workshop-github-fundamentals` の場合、以下の URL で Web サイトが公開される。
+
+https://ks6088ts-labs.github.io/workshop-github-fundamentals/
