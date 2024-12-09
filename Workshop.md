@@ -61,3 +61,33 @@ GitHub Actions 追加時点でのバージョンを `v0.0.1` として tag を�
 [Issue の作成](https://docs.github.com/ja/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) を参考に不具合チケットを切る。
 
 [リポジトリ用に Issue テンプレートを設定する](https://docs.github.com/ja/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository) ことで不具合報告のテンプレートを作成できる。
+
+### 不具合修正
+
+不具合修正用のブランチを作成し、修正コミットをブランチに対して追加する。
+
+```shell
+# 不具合修正用のブランチを作成
+git checkout -b bugfix/issue-1_fix-unit-test
+
+# ローカル環境で不具合修正を入れる
+
+# インデックスに変更を追加
+git add .
+
+# コミットメッセージを添えてコミット
+git commit -m "fix Debit method implementation"
+
+# リモートにコミットを push
+git push origin bugfix/issue-1_fix-unit-test
+```
+
+### プルリクエストの作成
+
+[pull request の作成](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) を参考にプルリクエストを作成する。
+
+GitHub Actions のテストが成功していることを確認する。
+
+レビュアーの承認を受けてからマージする。
+
+Issue を閉じる(プルリクエストに `Fixes #ISSUE_NUMBER` と記載しているとプルリクエストがマージされると自動でクローズされる)
